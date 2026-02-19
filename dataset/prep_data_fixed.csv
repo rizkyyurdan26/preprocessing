@@ -1,0 +1,41 @@
+id,age,income,score,city,job,education,satisfaction,is_active,signup_date,comments,churn,session_id
+1,58.0,3740.48,89,Jakarta ,Technician,High School,Excellent,Yes,2020-03-05,Good customer,0,sess_10000
+3,20.0,1532.06,49,jkt,enginer,Diploma,Poor,1,2020/13/01,Good customer,1,sess_10001
+3,,nan,95,Surabaya,Doctor,Bachelor ,Good,Y,05/03/2022,nan,1,sess_10002
+7,49.0,1126.14,65,Medan,Manager,Diploma,Excellent,,2020-07-11,Good customer,0,sess_10003
+10,63.0,1046.2,49,Yogyakarta,Doctor,Unknown,Poor,False,2020-09-17,Good customer,0,sess_10004
+3,43.0,4034.18,20,Jakarta,Lawyer,No Formal,Fair,Yes,2020/13/01,Good customer,0,sess_10005
+3,43.0,4034.18,20,Jakarta,Lawyer,No Formal,Fair,Yes,2020/13/01,Good customer,1,sess_10006
+37,37.0,1034.53,84,Bandungg,Teacher,Diploma,Fair,1,2020-09-20, ,1,sess_10007
+9,20.0,2197.32,N/A,Yogyakarta,Unknown,Bachelor,Excellent,No,2020-11-12, ,0,sess_10008
+27,64.0,1805.28,33,Medan,Artist,Master,Fair,N,31-02-2020,Good customer,1,sess_10009
+11,66.0,3874.83,56,Bandung,Manager,Bachelor,Poor,,2020-05-30,Good customer,0,sess_10010
+2,35.0,3981.48,71,Jakarta ,Technician,High School,Excellent,No,2020-08-27,Good customer,1,sess_10011
+14,49.0,1511.22,41,Jakarta,Accountant,Diploma,Poor,Yes,2020-04-10,Good customer,1,sess_10012
+19,45.0,3980.33,56,Bandungg,Manager,Master,Excellent,False,2020-09-01,Good customer,0,sess_10013
+4,29.0,5142.82,,Medan,Lawyer,Master,Good,Yes,2020-05-15, ,0,sess_10014
+12,18.0,3709.05,3,Yogyakarta,Engineer,Master,Excellent,1,2020-04-02,     ,0,sess_10015
+29,57.0,-999.0,52,,Accountant,Bachelor ,Poor,True,2020-05-23,Good customer,1,sess_10016
+16,42.0,2486.83,48,Jakarta,Doctor,Diploma,Excellent,0,2020-05-16,Good customer,0,sess_10017
+23,61.0,1000.96,61,Medan,Teacher,Diploma,N/A,No,2020-06-28,Good customer,1,sess_10018
+6,,2478.21,61,Bandung,Doctor,None,Fair,Yes,2020-03-15,Good customer,1,sess_10019
+8,120.0,7139.0,73,Surabaya,Doctor,Bachelor,Good,Yes,2020-03-22,Good customer,0,sess_10020
+17,31.0,3905.06,75,Medan,Engineer,High School,Poor,False,,Good customer,1,sess_10021
+34,3.0,4123.41,32,Jakarta,Engineer,High School,Poor,True,2020-06-04,Good customer,1,sess_10022
+25,38.0,4564.26,93,Jakarta,Artist,Bachelor,Fair,1,2020-05-09,Good customer,0,sess_10023
+18,-1.0,3585.62,57,SURABAYA,Farmer,Unknown,Excellent,Yes,2020-09-18,Good customer,0,sess_10024
+35,50.0,3645.86,59,Bandung,Doctor,High School,Excellent,0,2020-04-26,Good customer,1,sess_10025
+30,32.0,10100000.0,82,Jakarta,Artist,Master,Poor,Yes,2020-06-15,Good customer,0,sess_10026
+20,68.0,4160.94,,Surabaya,Engineer,Diploma,Good,Yes,2020-02-29,Good customer,1,sess_10027
+13,47.0,1434.37,14,Yogyakarta,Technician,Unknown,Fair,1,2020-02-03,Good customer,0,sess_10028
+32,61.0,2241.76,77,Medan,Artist,Bachelor,Good,Y,2020-06-06,Good customer,1,sess_10029
+5,24.0,3432.27,70,Bandung,Engineer,High School,Poor,No,Mar 05, 2021,Very unhappy!!!,1
+21,45.0,3450.8,19,Bandung,Artist,Master,Fair,Yes,2020-08-01,Good customer,0,sess_10031
+15,57.0,2358.04,35,,Doctor,High School,Excellent,No,2020-07-12,Good customer,1,sess_10032
+33,43.0,4034.18,20,Jakarta,Lawyer,No Formal,Fair,Yes,2020/13/01,Good customer,0,sess_10033
+26,52.0,5004.39,98,Yogyakarta,Artist,Diploma,Good,1,2020-06-10,Good customer,0,sess_10034
+24,43.0,2056.13,10,Medan,Accountant,Bachelor,Poor,Y,2020-07-21,Good customer,1,sess_10035
+22,55.0,4770.06,45,Yogyakarta,Technician,Bachelor,Excellent,1,2020-04-12,Good customer,0,sess_10036
+38,40.0,2371.45,40,Jakarta,Engineer,Master,Fair,No,2020-07-18, ,1,sess_10037
+31,46.0,1358.36,23,Bandung,Doctor,Bachelor,Fair,True,2020-05-27,Good customer,0,sess_10038
+36,53.0,2058.83,99,Yogyakarta,Engineer,High School,Good,Yes,2020-03-29,Good customer,1,sess_10039
